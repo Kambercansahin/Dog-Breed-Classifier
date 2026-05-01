@@ -1,0 +1,7 @@
+torch
+torchvision
+torchmetrics
+fastapi
+uvicorn
+pillow
+python-multipart
